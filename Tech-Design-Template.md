@@ -1,5 +1,3 @@
-
-
 # Context
 _Include a paragraph explaining the context in which this solution will be created. Ideally, the text should be short and use bullet points to structure the content, making it concise and clear. The text should contain information to locate the reader in relation to the scope and use cases related to the solution being documented._
 
@@ -33,12 +31,12 @@ _Important! You don’t have to add all the tables from the database model, you 
 
 ## User and application flow, constraints and limitations (optional)
 
-## User and application flow
+### User and application flow
 
 _For more complex solutions, it may be interesting to include a diagram showing the execution flow of the application with the most important points of this flow._
 
 _It may also be interesting to include a diagram or a step-by-step guide showing the main points of the user interaction with the solution. If this is well documented in Figma, it is not necessary to include this subsection._
 
-## Constraints and limitations
+### Constraints and limitations
 
-## A list with the limitations of the solution and what was not included in the current version of the solution.
+_A list with the limitations of the solution and what was not included in the current version of the solution._
